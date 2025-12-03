@@ -1,0 +1,40 @@
+ #circulo1 {
+    height: 34rem;
+    width: 34rem;
+    background-color: $primary;
+    position: absolute;
+    border-radius: 350px;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+#circulo2 {
+    height: 34rem;
+    width: 34rem;
+    background-color: $primary;
+    position: absolute;
+    border-radius: 350px;
+    bottom: 0;
+    transform: translate(130%, 50%);
+    z-index: 1;
+}
+
+@media (min-width: 300px) and (max-width: 600px) {
+    #circulo1{
+        height: 15rem;
+        width: 15rem;
+    }
+    #circulo2{
+        display: none;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1800px) {
+    #circulo1 {
+        height: 23rem;
+        width: 23rem;
+    }
+    #circulo2 {
+        display: none;
+    }
+}

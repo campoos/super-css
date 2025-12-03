@@ -1,0 +1,29 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+$primary: #F8A811;
+$on-primary: #ec9a1e;
+$black-text: #4A4848;
+$transparent-text: #AAAAAA;
+
+@import "./component-styles/header";
+@import "./component-styles/main";
+@import "./component-styles/circles";
+
+body {
+    height: 100dvh;
+    width: 100dvw;
+    display: flex;
+    flex-direction: column;
+    font-family: "Poppins", sans-serif;
+    overflow: hidden;
+}
+
+@media (min-width: 300px) and (max-width: 600px) {
+    * {
+        overflow: hidden;
+    }
+}

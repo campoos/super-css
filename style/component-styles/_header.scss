@@ -1,0 +1,97 @@
+ header{
+    display: flex;
+    width: 100%;
+    padding: 4rem 9rem;
+    align-items: center;
+    justify-content: space-between;
+    h1 {
+        font-size: 1rem;
+        z-index: 2;
+        color: white;
+    }
+    #links {
+        display: flex;
+        align-items: center;
+        gap: 4rem;
+        a {
+            font-size: 1rem;
+            text-decoration: none;
+            color: $transparent-text;
+            font-weight: 600;
+            transition: all 0.2s ease-in-out;
+            &:hover{
+                color: $black-text;
+            }
+        }
+        #selected {
+            color: $black-text;
+            text-decoration-line: underline;
+            text-decoration-color: $primary;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 4px;
+        }
+        #login {
+            color: $primary;
+            transition: all 0.2s ease-in-out;
+            &:hover {
+                color: $on-primary;
+            }
+        }
+    }
+}
+
+@media (min-width: 300px) and (max-width: 600px) {
+    
+    header {
+        padding: 2rem;
+        text-decoration: none;
+    }
+
+    header h1 {
+        display: none;
+    }
+
+    header #links {
+        width: 100%;
+        justify-content: end;
+    }
+
+    header #links #unselected {
+        display: none;
+        text-decoration: none;
+    }
+
+    header #links #selected {
+        display: none;
+        text-decoration: none;
+    }
+
+    header #links #login {
+        text-decoration: none;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1300px) {
+    header {
+        padding: 2rem 3rem;
+    }
+    header #links {
+        gap: 2.5rem;
+    }
+
+    header #links #unselected {
+        display: none;
+        text-decoration: none;
+    }
+
+    header #links #selected {
+        display: none;
+        text-decoration: none;
+    }
+}
+
+@media (min-width: 1301px) and (max-width: 1800px) {
+    header{
+        padding: 3rem 5rem;
+    }
+}

@@ -1,0 +1,142 @@
+@mixin flexCenter($bg-color, $padding) {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: $bg-color;
+    padding: $padding;
+}
+
+main {
+    display: flex;
+    flex-grow: 1;
+
+    #content {
+        @include flexCenter(transparent, 6.5rem);
+
+        #textContainer {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-top: 2rem;
+
+
+            h2 {
+                font-size: 4rem;
+                color: $primary;
+            }
+            span {
+                font-size: 1rem;
+                color: $transparent-text;
+            }
+            button {
+                width: 18.75rem;
+                height: 3.125rem;
+                background-color: $primary;
+                border: none;
+                color: white;
+                font-weight: bold;
+                font-size: 1rem;
+                transition: all 0.2s ease-in-out;
+                &:hover {
+                    background-color: $on-primary;
+                }
+            }
+            h3 {
+                font-size: 1.5rem;
+                color: $black-text;
+                strong {
+                    color: $primary;
+                }
+            }
+        }
+    }
+    #containerImage {
+        @include flexCenter(transparent, 0rem);
+        img {
+            height: 100%;
+            width: 100%;
+            z-index: 2;
+        }
+    }
+}
+
+@media (min-width: 300px) and (max-width: 600px) {
+    img {
+        display: none;
+    }
+    main {
+        padding: 0;
+        margin: 0;
+        
+    }
+    main #content {
+        width: 100dvw;
+        padding: 3rem;
+    }
+
+    main #content #textContainer {
+        padding: 0;
+        justify-content: center;
+        align-items: start;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+    }
+
+    main #content #textContainer h2 {
+        font-size: 2rem;
+    }
+
+    main #content #textContainer span {
+        display: none;
+    }
+
+    main #content #textContainer button {
+        font-size: 0.75rem;
+        width: 13rem;
+        height: 3rem;
+    }
+
+    main #content #textContainer h3 {
+        font-size: 0.75rem;
+    }
+
+    main #containerImage {
+        display: none;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1300px) {
+    main #content {
+        padding: 4rem 3rem;
+        width: 100%;
+        justify-content: center;
+    }
+
+    main #content #textContainer h2 {
+        font-size: 2.5rem;
+    }
+
+    main #content #textContainer h3 {
+        font-size: 1rem;
+    }
+
+    main #containerImage {
+        display: none;
+    }
+}
+
+@media (min-width: 1301px) and (max-width: 1800px) {
+    main #content {
+        padding: 3rem 2.5rem;
+    }
+
+    main #content #textContainer h2 {
+        font-size: 3rem;
+    }
+
+    main #content #textContainer h3 {
+        font-size: 1.5rem;
+    }
+}
